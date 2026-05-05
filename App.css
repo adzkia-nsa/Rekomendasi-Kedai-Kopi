@@ -1,0 +1,261 @@
+/* 1. Variabel Warna agar konsisten */
+:root {
+  --primary-brown: #5D3A1A;
+  --secondary-brown: #8B5E3C;
+  --light-cream: #F8F9FA;
+  --dark-overlay: rgba(0, 0, 0, 0.5);
+}
+
+/* 2. Global Style */
+body {
+  font-family: 'Inter', sans-serif; /* Pastikan font ini ada atau ganti ke sans-serif bawaan */
+  overflow-x: hidden;
+}
+
+/* 3. Navbar Customization */
+.navbar {
+  transition: all 0.3s ease;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: var(--primary-brown) !important;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333 !important;
+}
+
+.nav-link.active {
+  color: var(--primary-brown) !important;
+  font-weight: 700;
+}
+
+/* 4. Hero Section */
+.hero-section {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  /* Background diatur inline di React menggunakan heroImg */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--dark-overlay);
+}
+
+.hero-section h1 {
+  font-family: 'Playfair Display', serif; /* Font serif untuk kesan estetik */
+  font-size: 3.5rem;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 5. Custom Buttons */
+.btn-brown {
+  background-color: var(--primary-brown);
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-brown:hover {
+  background-color: #432a13;
+  color: white;
+}
+
+.btn-outline-light {
+  backdrop-filter: blur(8px); /* Efek blur di tombol kayak di Figma */
+  border-width: 2px;
+  transition: 0.3s;
+}
+
+.btn-outline-light:hover {
+  background-color: var(--secondary-brown);
+  border-color: var(--secondary-brown);
+}
+
+/* 6. Utility */
+.z-index-1 {
+  z-index: 1;
+}
+
+/* Responsive Setting */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+  
+  .hero-section p {
+    font-size: 1rem;
+  }
+}
+
+.stats-container {
+  position: absolute;
+  bottom: -40px; /* Bikin dia melayang setengah di luar hero */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 900px;
+  z-index: 10; /* Biar di atas element lain */
+  border-radius: 15px;
+}
+
+.text-brown {
+  color: #5D3A1A;
+}
+
+.stat-item h3 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.stat-item p {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive buat HP biar nggak numpuk */
+@media (max-width: 768px) {
+  .stats-container {
+    width: 95%;
+    bottom: -60px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .stat-item {
+    flex: 1 1 100px;
+  }
+  .stat-item px-md-5 {
+    border: none !important;
+  }
+}
+
+/* Card Styling */
+.card {
+  transition: transform 0.3s ease, shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-wrapper img {
+  height: 300px; /* Atur tinggi gambar agar seragam */
+  object-fit: cover; /* Biar gambar nggak gepeng */
+  border-radius: 2rem !important; /* Efek rounded deep seperti di desain */
+}
+
+.text-warning {
+  color: #FFC107 !important;
+}
+
+/* Responsif buat Mobile */
+@media (max-width: 768px) {
+  .card-img-wrapper img {
+    height: 200px;
+  }
+}
+
+/* CTA Section Styling */
+.cta-section {
+  background-color: #5D3A1A; /* Warna cokelat khas kedai kopi kamu */
+  background-image: linear-gradient(rgba(93, 58, 26, 0.9), rgba(93, 58, 26, 0.9)); 
+  /* Kamu bisa tambah url background pattern kalau mau lebih rame */
+}
+
+.btn-light-gray {
+  background-color: #D9D9D9;
+  color: #333;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-light-gray:hover {
+  background-color: #c0c0c0;
+  transform: scale(1.05);
+}
+
+.cta-section h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+.bg-brown-header {
+  background-color: #5D3A1A; /* Cokelat yang sama dengan Hero */
+}
+
+.btn-brown {
+  background-color: #5D3A1A;
+  color: white;
+}
+
+.btn-light-gray {
+  background-color: #E9ECEF;
+  color: #6C757D;
+}
+
+/* Biar input search-nya fokus */
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(93, 58, 26, 0.25);
+  border-color: #5D3A1A;
+}
+
+
+
+
+.bg-brown-header {
+  background-color: #5D3A1A;
+}
+
+.btn-brown {
+  background-color: #5D3A1A !important;
+  color: white !important;
+}
+
+.btn-light-gray {
+  background-color: #F0F2F5;
+  border-color: #DEE2E6;
+}
+
+.card-hover {
+  transition: transform 0.2s;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+}
+
+.text-brown {
+  color: #5D3A1A !important;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+/* Biar card hover di Jelajah nggak ganggu teks */
+.text-decoration-none:hover {
+  color: inherit;
+}
+
+.login-page .form-control:focus {
+  background-color: #e9e9e9 !important;
+  box-shadow: 0 0 0 0.25rem rgba(139, 94, 60, 0.25) !important;
+  outline: none;
+}
